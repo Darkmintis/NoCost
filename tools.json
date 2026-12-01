@@ -1,5 +1,11 @@
 [
   {
+    "name": "RestoSignals",
+    "description": "API and hosted MCP server for US restaurants and bars about to open, from public liquor-license, food-permit and business filings. Free with no key: liquor-license search (60 requests/hour) and state coverage counts; a key adds 100 one-time credits for scored venue leads.",
+    "url": "https://restosignals.com",
+    "category": "API Tools"
+  },
+  {
     "name": "Kilobat CLI",
     "description": "Free GPL-3.0-only macOS CLI for network diagnostics, Wi-Fi and traffic monitoring, with JSON output and a local MCP server. The desktop app is separate and proprietary.",
     "url": "https://github.com/seifip/kilobat-cli",
