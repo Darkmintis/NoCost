@@ -7500,6 +7500,12 @@
     "category": "Other"
   },
   {
+    "name": "PdfWord",
+    "description": "Free PDF tools in your browser: merge, split, convert, compress, edit and sign PDFs, with no sign-up required. 39 of the 61 tools run fully client-side.",
+    "url": "https://pdfwordtools.pages.dev",
+    "category": "Other"
+  },
+  {
     "name": "Peasy",
     "description": "Peasy is a lightweight, privacy-focused analytics tool for websites and products. Free plan includes 3,000 events per month.",
     "url": "https://peasy.so/",
