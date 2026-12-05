@@ -11704,5 +11704,11 @@
     "description": "100% free startup domain (78+ TLDs via direct IANA RDAP), live USPTO trademark, handle, and 28-variant typosquatting checker with zero signup.",
     "url": "https://brand-checker.appwrite.network",
     "category": "Developer Tools"
+  },
+  {
+    "name": "Kunavo AI API Error Diagnoser",
+    "description": "Inspects redacted AI API error JSON, SDK errors and SSE events locally in the browser to distinguish authentication, quota, rate-limit and stream failures. Free without an account or API key; it does not send model requests, test credentials or upload error responses. The separate Kunavo model API is paid.",
+    "url": "https://kunavo.com/tools/api-error-diagnoser",
+    "category": "API Tools"
   }
 ]
