@@ -3858,6 +3858,12 @@
     "category": "Hosting"
   },
   {
+    "name": "Free LLM API Hub",
+    "description": "Open dataset (MIT) of LLM API providers that offer a free tier or trial credits. Each entry has a check date and a link to the provider's docs; the data is served as a no-auth JSON API, CSV and llms.txt. The site and the data are free, with no account.",
+    "url": "https://freellmapihub.com/",
+    "category": "AI & Machine Learning"
+  },
+  {
     "name": "Free PO editor",
     "description": "Free for everybody",
     "url": "https://pofile.net/free-po-editor/",
