@@ -3414,6 +3414,12 @@
     "category": "Productivity"
   },
   {
+    "name": "FairValid",
+    "description": "Email verification for individual addresses and bulk jobs, available through the web app, REST API and hosted MCP integration.",
+    "url": "https://fairvalid.com",
+    "category": "API Tools"
+  },
+  {
     "name": "fakejson.com",
     "description": "FakeJSON helps you quickly generate fake data using its API. Make an API request describing what you want and how you want it. The API returns it all in JSON. Speed up the go-to-market process for ideas and fake it till you make it.",
     "url": "https://fakejson.com/",
