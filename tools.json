@@ -7116,6 +7116,12 @@
     "category": "Productivity"
   },
   {
+    "name": "OnlineCompiler.io",
+    "description": "Online compiler and code execution API for 46 languages; code runs in a sandbox on its servers. The browser editor needs no account. The free API plan (API key, no card) gives 100,000 runs a month, including grading against test cases.",
+    "url": "https://onlinecompiler.io/",
+    "category": "Developer Tools"
+  },
+  {
     "name": "OnlineExifViewer",
     "description": "View EXIF data online instantly for a photo including GPS location and metadata.",
     "url": "https://onlineexifviewer.com/",
