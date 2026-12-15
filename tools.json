@@ -11722,5 +11722,11 @@
     "description": "Inspects redacted AI API error JSON, SDK errors and SSE events locally in the browser to distinguish authentication, quota, rate-limit and stream failures. Free without an account or API key; it does not send model requests, test credentials or upload error responses. The separate Kunavo model API is paid.",
     "url": "https://kunavo.com/tools/api-error-diagnoser",
     "category": "API Tools"
+  },
+  {
+    "name": "TronixRent",
+    "description": "Compare TRON Energy and Bandwidth package quotes with estimated TRX burn. GET /v1/dashboard returns a timestamped JSON snapshot for building transfer cost previews. Reading quotes is free without an API key or wallet; renting resources is a separate paid action.",
+    "url": "https://tronix.rent/tron-energy-api",
+    "category": "API Tools"
   }
 ]
