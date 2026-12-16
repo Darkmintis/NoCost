@@ -2574,6 +2574,12 @@
     "category": "Hosting"
   },
   {
+    "name": "DeedArc Bridging Loan Calculator",
+    "description": "Free calculator for UK bridging-loan net advance, retained interest, fees, repayment costs and term scenarios.",
+    "url": "https://deedarc.com/tools/bridging-loan-calculator/",
+    "category": "Other"
+  },
+  {
     "name": "DeepAR",
     "description": "Augmented reality face filters for any platform with one SDK. The free plan provides up to 10 monthly active users (MAU) and tracks up to 4 faces",
     "url": "https://developer.deepar.ai/",
