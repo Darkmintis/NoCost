@@ -6,6 +6,12 @@
     "category": "Developer Tools"
   },
   {
+    "name": "SpokesX Short-Form Video Specs Checker",
+    "description": "Free no-login browser utility to preview TikTok, Instagram Reels, YouTube Shorts, and 16:9 safe zones (860x1280 strict union box, eye-line and subtitle clearance bands, 4:5 grid crop), check caption fold truncation and AI disclosures, and copy a Markdown framing QA brief.",
+    "url": "https://www.spokesx.com/tools/short-form-video-specs-checker",
+    "category": "Content Creation"
+  },
+  {
     "name": "Standup Tools",
     "description": "Shared board for live daily standups. The free plan includes unlimited names-only meetings and arcade speaker draws, five tracker-connected standups and one collaborative retrospective per team per month.",
     "url": "https://standup.tools/",
