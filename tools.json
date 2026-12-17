@@ -1,5 +1,11 @@
 [
   {
+    "name": "MaxGrowth AI Crawler Checker",
+    "description": "Free no-login web tool to audit any domain's robots.txt policies across 22 AI crawlers and verify /llms.txt readiness, backed by an open-source MIT Python CLI.",
+    "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
+    "category": "Developer Tools"
+  },
+  {
     "name": "Standup Tools",
     "description": "Shared board for live daily standups. The free plan includes unlimited names-only meetings and arcade speaker draws, five tracker-connected standups and one collaborative retrospective per team per month.",
     "url": "https://standup.tools/",
