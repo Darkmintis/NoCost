@@ -6,12 +6,12 @@
   <p>
     <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License"></a>
-    <img src="https://img.shields.io/badge/tools-1931-blue" alt="1931 tools">
+    <img src="https://img.shields.io/badge/tools-1957-blue" alt="1957 tools">
     <img src="https://img.shields.io/badge/categories-34-purple" alt="34 categories">
   </p>
 </div>
 
-A community-maintained database of **1,931 free developer tools** across **34 categories**. Every tool listed has a genuine free tier - no trials, no credit card required.
+A community-maintained database of **1,957 free developer tools** across **34 categories**. Every tool listed has a genuine free tier - no trials, no credit card required.
 
 **Why contribute?** Your PR helps developers discover tools that save them time and money.
 
