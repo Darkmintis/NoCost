@@ -5124,9 +5124,9 @@
     "category": "Other"
   },
   {
-    "name": "IP Geolocation API by ipwho.org",
-    "description": "2,000 free requests per day. Fast, enterprise grade API at non-enterprise prices. Trusted by developers, corporate, government and education clients. Servers in 12+ regions.",
-    "url": "https://ipwho.org/",
+    "name": "IPWho.org IP Geolocation API",
+    "description": "IP geolocation API with ASN, timezone and currency data. Free plan: 2,000 lookups per day with every data field, no credit card needed.",
+    "url": "https://www.ipwho.org/",
     "category": "Other"
   },
   {
