@@ -966,6 +966,12 @@
     "category": "Security"
   },
   {
+    "name": "Bitpont Developer API",
+    "description": "Read DeFi markets, order books and bridge assets as JSON. Public requests work without an account, API key or wallet.",
+    "url": "https://www.bitpont.com/developers/free-access/",
+    "category": "API Tools"
+  },
+  {
     "name": "bitrise.io",
     "description": "An iOS CI/CD with 200 free builds/month",
     "url": "https://www.bitrise.io/",
