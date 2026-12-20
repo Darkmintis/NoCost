@@ -41,7 +41,7 @@ Required fields: `name`, `description`, `url`, `category`.
 
 ## Ways to contribute
 
-- **Add a tool** - know a great free tool that's missing? Open a PR.
+- **Add a tool** - know a great free tool that's missing? Open a PR (tool additions are PR-only).
 - **Fix a description** - make it clearer or fix a typo.
 - **Remove a tool** - if a tool dropped its free tier or shut down.
 - **Report an issue** - found something inaccurate? Open an issue.

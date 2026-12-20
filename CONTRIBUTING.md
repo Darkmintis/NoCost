@@ -2,6 +2,8 @@
 
 This repository is the database behind NoCost.dev. If you want to add or fix a tool listing, this is the only repo you need.
 
+> **Tool additions are pull-request only.** Please don't open an issue to request a tool — edit `tools.json` and open a PR. Use issues for bug reports on existing entries.
+
 ## Before you open a PR
 
 - Check that the tool has a real free tier and is still active.
@@ -124,8 +126,9 @@ After your PR is merged into `Darkmintis/NoCost`, the site automatically syncs t
 
 ## Help
 
-- Questions: https://github.com/Darkmintis/NoCost/issues
+- Add a tool: open a pull request (see above)
 - Bugs in data: open an issue in this repo
+- Questions: https://github.com/Darkmintis/NoCost/issues
 
 ## License
 

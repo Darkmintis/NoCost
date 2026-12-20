@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Add or update a tool (open a PR)
+    url: https://github.com/Darkmintis/NoCost/edit/main/tools.json
+    about: Edit tools.json and submit a pull request. Tool additions are accepted as PRs, not issues.
+  - name: Contribution guide
+    url: https://github.com/Darkmintis/NoCost/blob/main/CONTRIBUTING.md
+    about: How to add or remove a tool, and run the validator before opening a PR.
