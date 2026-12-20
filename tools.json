@@ -11740,5 +11740,11 @@
     "description": "Schedule and publish posts to 15 social networks from one dashboard, with analytics. The free plan includes 3 connected accounts (1 per platform), 1 post per day, 3 scheduled posts, 100 MB media storage and API access (10 requests/day).",
     "url": "https://www.bulkpublish.com",
     "category": "Productivity"
+  },
+  {
+    "name": "TokenMost",
+    "description": "Directory of free AI API quotas, trial credits, and discounts. Each entry links to the provider's official page with the date it was checked and is marked verified, pending re-check, or expired; the data is also published as deals.json, llms.txt, and RSS. Free access, no signup.",
+    "url": "https://tokenmost.com/en.html",
+    "category": "AI & Machine Learning"
   }
 ]
