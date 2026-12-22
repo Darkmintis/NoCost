@@ -11752,5 +11752,11 @@
     "description": "Directory of free AI API quotas, trial credits, and discounts. Each entry links to the provider's official page with the date it was checked and is marked verified, pending re-check, or expired; the data is also published as deals.json, llms.txt, and RSS. Free access, no signup.",
     "url": "https://tokenmost.com/en.html",
     "category": "AI & Machine Learning"
+  },
+  {
+    "name": "A7s Analytics (A7s.ai)",
+    "description": "Web and AI crawler analytics with a permanent free tier (no credit card, no trial limit): 5 sites, 1 seat, 100K human PV/mo, 100 MCP/HTTP API queries/mo, 1 funnel/site, 30-day raw retention (forever daily totals), and unbilled AI/bot visits & custom events (1M/mo fair-use cap each). Sub-2 KB tracker, read-only HTTP Stats API, and MCP endpoint. Overages get a 7-day grace period; payment revenue connectors require paid plans.",
+    "url": "https://a7s.ai",
+    "category": "Analytics"
   }
 ]
