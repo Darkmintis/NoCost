@@ -11758,5 +11758,11 @@
     "description": "Web and AI crawler analytics with a permanent free tier (no credit card, no trial limit): 5 sites, 1 seat, 100K human PV/mo, 100 MCP/HTTP API queries/mo, 1 funnel/site, 30-day raw retention (forever daily totals), and unbilled AI/bot visits & custom events (1M/mo fair-use cap each). Sub-2 KB tracker, read-only HTTP Stats API, and MCP endpoint. Overages get a 7-day grace period; payment revenue connectors require paid plans.",
     "url": "https://a7s.ai",
     "category": "Analytics"
+  },
+  {
+    "name": "WebGPU storm clouds",
+    "description": "Compare frame times with and without lightning in the same WebGPU scene. Read and download the WGSL shaders for each render pass. The viewer works without WebGPU. The animation contains flashes.",
+    "url": "https://anriku-ventures.github.io/webgpu-storm-clouds/",
+    "category": "Developer Tools"
   }
 ]
