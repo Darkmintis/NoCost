@@ -1,5 +1,11 @@
 [
   {
+    "name": "Seb AI",
+    "description": "AI provider with tools/reasoning. Free models: S1Mini, S1, S1Pro, S2, Coder, S3. Premium: S4, S4.1.",
+    "url": "https://sebaioffical.lovable.app",
+    "category": "AI Tools"
+  },
+  {
     "name": "MaxGrowth AI Crawler Checker",
     "description": "Free no-login web tool to audit any domain's robots.txt policies across 22 AI crawlers and verify /llms.txt readiness, backed by an open-source MIT Python CLI.",
     "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
