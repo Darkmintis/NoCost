@@ -11764,5 +11764,11 @@
     "description": "Browser-local bank statement converter that turns PDF bank statements into Excel, CSV, QuickBooks, Xero, OFX, QFX or QBO without uploading files. Free tier available with no credit card required.",
     "url": "https://statementdrop.com/",
     "category": "Productivity"
+  },
+  {
+    "name": "LLM Cost",
+    "description": "Calculator for estimating LLM API costs by model and token volume. Covers 115 models from 12 providers, with a link to each provider's official pricing page. Free to use without signup; the price data is also available as JSON under CC BY 4.0.",
+    "url": "https://llmcost.tech",
+    "category": "Developer Tools"
   }
 ]
