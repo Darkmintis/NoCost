@@ -11586,6 +11586,12 @@
     "category": "Other"
   },
   {
+    "name": "Zipline",
+    "description": "Managed Linux x86-64 runners for GitHub Actions with 2 to 64 vCPU, used by changing the runs-on line of a workflow. Free tier of 12,000 vCPU-minutes per month on any runner size, no credit card needed.",
+    "url": "https://zipline.fast",
+    "category": "CI/CD"
+  },
+  {
     "name": "ZITADEL Cloud",
     "description": "A turnkey user and access management that works for you and supports multi-tenant (B2B) use cases. Free for up to 25,000 authenticated requests, with all security features (no paywall for OTP, Passwordless, Policies, and so on).",
     "url": "https://zitadel.com/",
