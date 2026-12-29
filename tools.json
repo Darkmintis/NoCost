@@ -11776,5 +11776,11 @@
     "description": "Calculator for estimating LLM API costs by model and token volume. Covers 115 models from 12 providers, with a link to each provider's official pricing page. Free to use without signup; the price data is also available as JSON under CC BY 4.0.",
     "url": "https://llmcost.tech",
     "category": "Developer Tools"
+  },
+  {
+    "name": "Fish Voice",
+    "description": "Browser-based AI voice generator and text-to-speech studio with 300+ public voice styles in English, Chinese, Japanese, Korean, Spanish and Portuguese. Direct scripts with punctuation and cues, adjust pacing and pauses, then render MP3 takes with public voices, prompt-driven Voice Design or a consent-gated private voice clone built from a 10-60 second authorized reference clip. Free tier includes welcome credits and a 120-character test render, with optional paid plans from $9.90/month.",
+    "url": "https://fishvoices.com/",
+    "category": "AI & Machine Learning"
   }
 ]
