@@ -11782,5 +11782,11 @@
     "description": "Convert up to 10 HEIC or HEIF images (30 MB each) to JPEG in the browser without uploading them. Adjust quality and save individual images or one ZIP for use in web projects. Free without an account.",
     "url": "https://bunnycleaner.com/heic-to-jpg/",
     "category": "Design Tools"
+  },
+  {
+    "name": "Bunny Sign Signature Generator",
+    "description": "Draw a handwritten mark using a mouse or touchscreen, set the stroke width and save a transparent PNG for a web layout. Runs in the browser without an account.",
+    "url": "https://sign.bunnypdf.com/signature-generator/",
+    "category": "Design Tools"
   }
 ]
