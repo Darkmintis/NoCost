@@ -11776,5 +11776,11 @@
     "description": "Calculator for estimating LLM API costs by model and token volume. Covers 115 models from 12 providers, with a link to each provider's official pricing page. Free to use without signup; the price data is also available as JSON under CC BY 4.0.",
     "url": "https://llmcost.tech",
     "category": "Developer Tools"
+  },
+  {
+    "name": "Bunny Cleaner HEIC to JPG",
+    "description": "Convert up to 10 HEIC or HEIF images (30 MB each) to JPEG in the browser without uploading them. Adjust quality and save individual images or one ZIP for use in web projects. Free without an account.",
+    "url": "https://bunnycleaner.com/heic-to-jpg/",
+    "category": "Design Tools"
   }
 ]
