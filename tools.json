@@ -11776,5 +11776,11 @@
     "description": "Calculator for estimating LLM API costs by model and token volume. Covers 115 models from 12 providers, with a link to each provider's official pricing page. Free to use without signup; the price data is also available as JSON under CC BY 4.0.",
     "url": "https://llmcost.tech",
     "category": "Developer Tools"
+  },
+  {
+    "name": "CiteRepair GEO Skill",
+    "description": "Free skill for Claude Code and Codex that audits a website's codebase for AI crawler access in robots.txt, llms.txt coverage, JSON-LD structured data and missing buyer answers, then edits the project files to add direct answers without inventing facts. Installs as one MIT-licensed SKILL.md file, runs locally on the user's machine, and needs no account. The skill is completely free; CiteRepair's optional web plans are separate.",
+    "url": "https://citerepair.com/geo-skill",
+    "category": "Developer Tools"
   }
 ]
