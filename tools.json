@@ -11776,5 +11776,11 @@
     "description": "Calculator for estimating LLM API costs by model and token volume. Covers 115 models from 12 providers, with a link to each provider's official pricing page. Free to use without signup; the price data is also available as JSON under CC BY 4.0.",
     "url": "https://llmcost.tech",
     "category": "Developer Tools"
+  },
+  {
+    "name": "Fine Voice",
+    "description": "Browser-based AI voice generator and text-to-speech studio that turns scripts into narration in dozens of languages and accents with 452 studio voices. Includes speed, stress and emotion controls, consent-first instant voice cloning from a few seconds of approved audio, text-prompted voice design and a developer TTS API. Free tier: the in-browser demo works without an account for up to 120 characters per conversion, and a free sign-up adds 15 welcome credits.",
+    "url": "https://finevoice.org/",
+    "category": "AI & Machine Learning"
   }
 ]
