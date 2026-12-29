@@ -11776,5 +11776,11 @@
     "description": "Calculator for estimating LLM API costs by model and token volume. Covers 115 models from 12 providers, with a link to each provider's official pricing page. Free to use without signup; the price data is also available as JSON under CC BY 4.0.",
     "url": "https://llmcost.tech",
     "category": "Developer Tools"
+  },
+  {
+    "name": "SAM 3D",
+    "description": "Browser platform that turns a single photo into segmented 3D objects, people, and scenes, with GLB, OBJ, or PLY export; free plan includes 10 monthly credits and up to 2 downloads per day.",
+    "url": "https://sam-3d.com",
+    "category": "AI & Machine Learning"
   }
 ]
