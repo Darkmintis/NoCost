@@ -11776,5 +11776,11 @@
     "description": "Calculator for estimating LLM API costs by model and token volume. Covers 115 models from 12 providers, with a link to each provider's official pricing page. Free to use without signup; the price data is also available as JSON under CC BY 4.0.",
     "url": "https://llmcost.tech",
     "category": "Developer Tools"
+  },
+  {
+    "name": "PresellKit Advertorial Skill",
+    "description": "Free single-file skill for Claude Code and Codex that turns verified product facts into standalone HTML/CSS advertorial or listicle pre-sell pages for DTC marketing. It asks users to confirm a numbered list of product facts first, checks prices, buttons, ad labels and mobile layout, flags missing facts instead of inventing claims, and runs locally with the user's own Claude or Codex plan.",
+    "url": "https://presellkit.com/claude-advertorial-skill",
+    "category": "AI & Machine Learning"
   }
 ]
