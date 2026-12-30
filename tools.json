@@ -11794,5 +11794,11 @@
     "description": "Exchange rates API with history back to 1980 and every endpoint on every plan. The free plan gives 1,000 requests per day, with no credit card. 35,000 requests per day from $7/month. Daily rates cover 160+ active currency codes, most from central bank reference rates.",
     "url": "https://exchangerates.dev/",
     "category": "API Tools"
+  },
+  {
+    "name": "Agent Parts",
+    "description": "Search agent tools by interface and authentication, then look up a dated profile with source links. The free REST API and read-only MCP server share 120 requests per IP per minute. No account, key or card required.",
+    "url": "https://agentparts.dev/data/",
+    "category": "API Tools"
   }
 ]
