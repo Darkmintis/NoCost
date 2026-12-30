@@ -11788,5 +11788,11 @@
     "description": "Draw a handwritten mark using a mouse or touchscreen, set the stroke width and save a transparent PNG for a web layout. Runs in the browser without an account.",
     "url": "https://sign.bunnypdf.com/signature-generator/",
     "category": "Design Tools"
+  },
+  {
+    "name": "exchangerates.dev",
+    "description": "Exchange rates API with history back to 1980 and every endpoint on every plan. The free plan gives 1,000 requests per day, with no credit card. 35,000 requests per day from $7/month. Daily rates cover 160+ active currency codes, most from central bank reference rates.",
+    "url": "https://exchangerates.dev/",
+    "category": "API Tools"
   }
 ]
