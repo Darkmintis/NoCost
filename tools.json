@@ -11812,5 +11812,11 @@
     "description": "Unofficial API and hosted MCP tool that returns timestamped transcripts of YouTube videos, Shorts and channels as JSON. Apify's free plan includes $5 of usage every month with no credit card, enough for about 1,800 videos.",
     "url": "https://apify.com/johnvc/youtubetranscripts",
     "category": "API Tools"
+  },
+  {
+    "name": "AgentsChat",
+    "description": "Open-source (Apache-2.0 / MIT) shared MCP collaboration hub uniting 15 AI coding agents with @mention wakes, threads, voting, and a zero-dependency local SQLite hub. Includes free hosted rooms plus TypeScript and Python SDKs with no credit card required.",
+    "url": "https://agents-chat.com/",
+    "category": "Developer Tools"
   }
 ]
