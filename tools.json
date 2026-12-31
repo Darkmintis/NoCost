@@ -3660,6 +3660,12 @@
     "category": "Design"
   },
   {
+    "name": "Fly.io",
+    "description": "Runs Docker containers and full-stack apps on VMs in regions around the world. The Free plan includes $5 of usage every month, up to 3 Machines and 3 Sprites. Credit card required.",
+    "url": "https://fly.io/",
+    "category": "Hosting"
+  },
+  {
     "name": "fogcreek.com",
     "description": "Bug tracking and project management. Free for 2 users",
     "url": "https://fogcreek.com/fogbugz/",
