@@ -11812,5 +11812,11 @@
     "description": "Unofficial API and hosted MCP tool that returns timestamped transcripts of YouTube videos, Shorts and channels as JSON. Apify's free plan includes $5 of usage every month with no credit card, enough for about 1,800 videos.",
     "url": "https://apify.com/johnvc/youtubetranscripts",
     "category": "API Tools"
+  },
+  {
+    "name": "BulkMail",
+    "description": "Transactional email API for sending verification codes, account notices and order updates from your own domain, with delivery status for each email and webhooks. The free plan allows 5 emails a day (150 a month), no credit card required.",
+    "url": "https://bulkmail.dev",
+    "category": "Email Services"
   }
 ]
