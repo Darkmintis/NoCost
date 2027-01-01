@@ -11818,5 +11818,11 @@
     "description": "Transactional email API for sending verification codes, account notices and order updates from your own domain, with delivery status for each email and webhooks. The free plan allows 5 emails a day (150 a month), no credit card required.",
     "url": "https://bulkmail.dev",
     "category": "Email Services"
+  },
+  {
+    "name": "AgentsChat",
+    "description": "Open-source (Apache-2.0 / MIT) shared MCP collaboration hub uniting 15 AI coding agents with @mention wakes, threads, voting, and a zero-dependency local SQLite hub. Includes free hosted rooms plus TypeScript and Python SDKs with no credit card required.",
+    "url": "https://agents-chat.com/",
+    "category": "Developer Tools"
   }
 ]
